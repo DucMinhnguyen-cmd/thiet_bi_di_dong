@@ -1,0 +1,39 @@
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Python environments and caches
+**/.venv/
+**/venv/
+**/__pycache__/
+**/.pytest_cache/
+**/.ruff_cache/
+**/*.py[cod]
+
+# JavaScript dependencies and generated web builds
+**/node_modules/
+backend/backend/app/frontend/
+backend/frontend/dist/
+
+# Flutter and Android local/generated files
+**/.dart_tool/
+**/build/
+**/local.properties
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/key.properties
+*.jks
+*.keystore
+
+# Local databases, backups, and logs
+*.db
+*.sqlite
+*.bak
+*.mdf
+*.ldf
+*.log
+coverage/
+htmlcov/
+test-results/
+playwright-report/

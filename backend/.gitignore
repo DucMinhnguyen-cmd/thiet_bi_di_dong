@@ -1,0 +1,11 @@
+.vscode/*
+!.vscode/extensions.json
+.env
+.env.*
+!.env.example
+node_modules/
+backend/app/frontend/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
